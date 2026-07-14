@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Roaster Shop",
+  "description": "Online coffee shop with AI assistant for recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
